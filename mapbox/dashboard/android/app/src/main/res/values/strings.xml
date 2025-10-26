@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">lifeontrack</string>
+    <string name="title_activity_main">lifeontrack</string>
+    <string name="package_name">com.example.lifeontrack</string>
+    <string name="custom_url_scheme">com.example.lifeontrack</string>
+</resources>

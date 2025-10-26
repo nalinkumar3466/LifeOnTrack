@@ -1,0 +1,115 @@
+
+/* App.css */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f4f4f9;
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  background-color: #007cbf;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo {
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.map-container {
+  height: 500px;
+  margin: 20px auto;
+  border: 2px solid #007cbf;
+  border-radius: 10px;
+}
+
+.routes-section {
+  background-color: white;
+  padding: 20px;
+  margin: 20px auto;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+}
+
+.routes-section h2 {
+  color: #007cbf;
+}
+
+.route-button {
+  background-color: #007cbf;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin: 10px 0;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.route-button:hover {
+  background-color: #005f8f;
+}
+
+.route-details, .hospital-details {
+  background-color: white;
+  padding: 20px;
+  margin: 20px auto;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+}
+
+.route-details h2, .hospital-details h2 {
+  color: #007cbf;
+}
+
+.route-details p, .hospital-details p {
+  margin: 10px 0;
+}
+
+.route-details ol, .hospital-details ul {
+  padding-left: 20px;
+}
+
+.route-details li, .hospital-details li {
+  margin: 5px 0;
+}
+
+.hospital-details a {
+  color: #007cbf;
+  text-decoration: none;
+}
+
+.hospital-details a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .map-container {
+    height: 400px;
+  }
+
+  .header {
+    font-size: 20px;
+  }
+
+  .route-button {
+    font-size: 14px;
+  }
+
+  .route-details p,
+  .route-details li,
+  .hospital-details p,
+  .hospital-details li {
+    font-size: 14px;
+  }
+}

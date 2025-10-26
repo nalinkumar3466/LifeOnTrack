@@ -1,0 +1,173 @@
+[
+    {
+        "name": "PSG Hospitals",
+        "coordinates": [77.0067, 11.0183],
+        "address": "Peelamedu, Coimbatore, Tamil Nadu 641004",
+        "contact": "+91 422 257 3333",
+        "emergency": true,
+        "specialties": ["Cardiology", "Orthopedics", "Neurosurgery"],
+        "website": "https://www.psghospitals.com"
+    },
+    {
+        "name": "Kovai Medical Center and Hospital (KMCH)",
+        "coordinates": [77.0403, 11.0444],
+        "address": "Avinashi Road, Coimbatore, Tamil Nadu 641014",
+        "contact": "+91 422 432 0000",
+        "emergency": true,
+        "specialties": ["Cardiology", "Nephrology", "Trauma Care"],
+        "website": "https://www.kmchhospitals.com"
+    },
+    {
+        "name": "Ganga Hospital",
+        "coordinates": [76.9525, 11.0261],
+        "address": "Mettupalayam Road, Coimbatore, Tamil Nadu 641030",
+        "contact": "+91 422 248 2828",
+        "emergency": true,
+        "specialties": ["Orthopedics", "Spine Surgery", "Neurosurgery"],
+        "website": "https://www.gangahospital.com"
+    },
+    {
+        "name": "Sri Ramakrishna Hospital",
+        "coordinates": [76.9764, 11.0233],
+        "address": "Saravanampatti, Coimbatore, Tamil Nadu 641035",
+        "contact": "+91 422 434 8888",
+        "emergency": true,
+        "specialties": ["Cardiology", "Oncology", "Neurosurgery"],
+        "website": "https://www.sriramakrishnahospital.com"
+    },
+    {
+        "name": "KG Hospital",
+        "coordinates": [76.9717, 11.0],
+        "address": "Hopes College, Coimbatore, Tamil Nadu 641004",
+        "contact": "+91 422 249 9122",
+        "emergency": true,
+        "specialties": ["Cardiology", "Neurosurgery", "Emergency Care"],
+        "website": "http://www.kghospital.com"
+    },
+    {
+        "name": "Royal Care Hospital",
+        "coordinates": [77.0886, 11.0586],
+        "address": "Saravanampatti, Coimbatore, Tamil Nadu 641035",
+        "contact": "+91 422 420 9393",
+        "emergency": true,
+        "specialties": ["Cardiology", "Nephrology", "Emergency Services"],
+        "website": "http://royalcarehospital.com"
+    },
+    {
+        "name": "GEM Hospital",
+        "coordinates": [76.9953, 10.9994],
+        "address": "Avinashi Road, Coimbatore, Tamil Nadu 641014",
+        "contact": "+91 422 248 2455",
+        "emergency": true,
+        "specialties": ["Orthopedics", "Spine Surgery", "Trauma Care"],
+        "website": "http://www.gemhospital.org"
+    },
+    {
+        "name": "ESI Hospital",
+        "coordinates": [77.0242, 11.0089],
+        "address": "Chinniyampalayam, Coimbatore, Tamil Nadu 641062",
+        "contact": "+91 422 257 2452",
+        "emergency": true,
+        "specialties": ["General Medicine", "Orthopedics", "Surgical Services"],
+        "website": "http://esihospitals.gov.in"
+    },
+    {
+        "name": "Karpagam Hospital",
+        "coordinates": [77.0064, 10.8839],
+        "address": "Coimbatore, Tamil Nadu 641021",
+        "contact": "+91 422 252 2543",
+        "emergency": true,
+        "specialties": ["General Medicine", "Orthopedics", "Emergency Care"],
+        "website": "http://www.karpagamhospital.com"
+    },
+    {
+        "name": "Vasan Eye Care Hospital",
+        "coordinates": [76.9861, 11.0122],
+        "address": "R S Road, Coimbatore, Tamil Nadu 641002",
+        "contact": "+91 422 433 2828",
+        "emergency": false,
+        "specialties": ["Ophthalmology", "Retina Care", "Cataract Surgery"],
+        "website": "https://www.vasaneye.com"
+    },
+    {
+        "name": "Aravind Eye Hospital - Coimbatore",
+        "coordinates": [76.9917, 11.0039],
+        "address": "Avinashi Road, Coimbatore, Tamil Nadu 641014",
+        "contact": "+91 422 436 5000",
+        "emergency": false,
+        "specialties": ["Ophthalmology", "Cataract Surgery", "Retina Care"],
+        "website": "https://www.aravind.org"
+    },
+    {
+        "name": "Coimbatore Kidney Centre",
+        "coordinates": [76.9783, 11.0167],
+        "address": "Ramanathapuram, Coimbatore, Tamil Nadu 641045",
+        "contact": "+91 422 231 1111",
+        "emergency": true,
+        "specialties": ["Nephrology", "Dialysis", "Urology"],
+        "website": "http://www.coimbatorekidneycentre.com"
+    },
+    {
+        "name": "Sundaram Medical Foundation - Palakkad",
+        "coordinates": [76.6625, 10.7850],
+        "address": "Palakkad, Kerala 678001",
+        "contact": "+91 491 253 5555",
+        "emergency": true,
+        "specialties": ["Cardiology", "Orthopedics", "General Surgery"],
+        "website": "https://www.smfhospital.com"
+    },
+    {
+        "name": "Medwin Hospital",
+        "coordinates": [77.0278, 11.0234],
+        "address": "Peelamedu, Coimbatore, Tamil Nadu 641004",
+        "contact": "+91 422 257 7777",
+        "emergency": true,
+        "specialties": ["Orthopaedics", "Radiology", "Anaesthesia", "Critical Care"],
+        "website": "https://medwinhospital.in"
+    },
+    {
+        "name": "G. Kuppuswamy Naidu Memorial Hospital",
+        "coordinates": [76.9611, 11.0168],
+        "address": "Pappanaickenpalayam, Coimbatore, Tamil Nadu 641037",
+        "contact": "+91 422 222 2222",
+        "emergency": true,
+        "specialties": ["Cardiology", "Oncology", "Orthopaedics"],
+        "website": "https://www.gknmhospital.org"
+    },
+    {
+        "name": "Pristyne Care",
+        "coordinates": [76.9856, 11.0247],
+        "address": "RS Puram, Coimbatore, Tamil Nadu 641002",
+        "contact": "+91 422 123 4567",
+        "emergency": true,
+        "specialties": ["General Surgery", "Orthopaedics", "Gastroenterology"],
+        "website": "https://www.pristynecare.com"
+    },
+    {
+        "name": "Lifecare Medical Centre",
+        "coordinates": [76.9734, 11.0156],
+        "address": "Gandhipuram, Coimbatore, Tamil Nadu 641012",
+        "contact": "+91 422 234 5678",
+        "emergency": true,
+        "specialties": ["Preventive Health Check-ups", "Diagnostic Tests", "General Medicine"],
+        "website": "https://www.lifecaremedicalcentre.com"
+    },
+    {
+        "name": "Cure and Care Hospital",
+        "coordinates": [76.9945, 11.0198],
+        "address": "Sai Baba Colony, Coimbatore, Tamil Nadu 641011",
+        "contact": "+91 422 456 7890",
+        "emergency": true,
+        "specialties": ["General Medicine", "Emergency Services", "Critical Care"],
+        "website": "http://cureandcarehospital.com"
+    },
+    {
+        "name": "Vivekananda Medical Care",
+        "coordinates": [77.0123, 11.0278],
+        "address": "Ganapathy, Coimbatore, Tamil Nadu 641006",
+        "contact": "+91 422 678 9101",
+        "emergency": true,
+        "specialties": ["Cardiology", "Orthopaedics", "General Medicine"],
+        "website": "http://vivekanandamedicalcare.com"
+    }
+]
